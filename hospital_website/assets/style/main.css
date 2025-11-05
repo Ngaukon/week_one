@@ -1,0 +1,212 @@
+nav {
+  background-color: darkcyan;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+}
+
+nav ul {
+  display: flex;
+  list-style-type: none;
+}
+
+nav ul li {
+  margin: 0 20px 0 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  font-size: 17px;
+  padding: 10px;
+  border-radius: 50px;
+  transition: 0.5s;
+}
+
+nav ul li a:hover {
+  background-color: green;
+}
+
+.hero-image {
+  background-image: url("https://cdn.pixabay.com/photo/2016/11/08/05/29/operation-1807543_1280.jpg");
+  background-position: center;
+  background-size: cover;
+  width: 100%;
+  height: 80vh;
+  background-repeat: no-repeat;
+  margin-top: 20px;
+}
+
+.hero-text {
+  text-align: center;
+  position: relative;
+  top: 50%;
+  font-size: 45px;
+  font-weight: bold;
+  color: tomato;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+footer {
+  text-align: center;
+  background-color: darkcyan;
+  color: #fff;
+  margin-top: 40px;
+  padding: 1em 0;
+  bottom: 0;
+}
+
+.content p::first-letter {
+  font-size: 2em;
+  color: crimson;
+}
+
+.content p::first-line {
+  text-transform: uppercase;
+}
+
+/* About Page Styles */
+#about-us {
+  background-color: #fff;
+  padding: 20px;
+}
+
+#about-us h1 {
+  text-align: center;
+  color: darkcyan;
+}
+
+#about-us h2 {
+  color: darkcyan;
+  font-size: 23px;
+  text-decoration: underline;
+}
+
+#about-us p,
+ul,
+ol {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.8;
+}
+
+/* Contact page styling */
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  gap: 20px;
+}
+
+.form {
+  flex: 1;
+  max-width: 400px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.input input,
+textarea {
+  width: 80%;
+  padding: 8px;
+}
+
+input[type="submit"] {
+  padding: 10px 20px;
+  background-color: #1976d2;
+  color: #fff;
+  border: none;
+}
+
+.map {
+  flex: 1;
+}
+
+.map iframe {
+  width: 100%;
+  height: 250px;
+}
+
+/* table section */
+.table-section {
+  max-width: 800px;
+  padding: 10px;
+  margin: 20px;
+}
+table {
+  width: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+  border: 1px solid darkcyan;
+  border-color: rgb(85, 201, 201);
+}
+thead th {
+  background-color: darkcyan;
+  padding: 6px;
+  color: #fff;
+  text-align: left;
+}
+tbody td {
+  background-color: rgb(1, 54, 54);
+  color: #fff;
+  padding: 3px;
+}
+
+/* Gallerly Styles */
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.gallerly {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.gallerly-item {
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallerly-item img {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.gallerly-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.gallerly-item:hover img {
+  transform: scale(1.05);
+  border-radius: 10px;
+}
+
+/* Carousel styling */
+.carousel-item img {
+  height: 500px;
+  margin-top: 30px;
+  object-fit: cover;
+}
+
+.carousel-caption {
+  bottom: 30px;
+}
+
+.carousel-caption h5,
+.carousel-caption p {
+  background: rgba(0, 0, 0, 0.5);
+  display: inline-block;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
